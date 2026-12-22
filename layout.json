@@ -1,0 +1,10 @@
+{
+  "kind": "portfolio",
+  "color": "#4f46e5",
+  "sections": [
+    "about",
+    "projects",
+    "services",
+    "contact"
+  ]
+}

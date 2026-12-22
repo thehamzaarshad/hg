@@ -1,0 +1,5 @@
+{
+  "framework": "portfolio",
+  "build": "npm run build",
+  "output": "build"
+}
